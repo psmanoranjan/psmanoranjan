@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="P. S. Manoranjan Jena - AI/ML-driven alloy design"/>
+  <img src="banner.svg" width="100%" alt="P. S. Manoranjan Jena - AI/ML-driven alloy design"/>
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="720" alt="Training MACE potentials on DFT data | ML screening of refractory alloys | From electrons to macroscopic strength | Atomic-resolution data meets machine learning"/>
+  <img src="typing.svg" width="720" alt="Training MACE potentials on DFT data | ML screening of refractory alloys | From electrons to macroscopic strength | Atomic-resolution data meets machine learning"/>
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@ I am a materials scientist who uses **machine learning and first-principles phys
 ### Workflow
 
 <p align="center">
-  <img src="assets/workflow.svg" width="100%" alt="DFT, MACE potential, ML and CALPHAD screening, alloy making, validation, feedback loop"/>
+  <img src="workflow.svg" width="100%" alt="DFT, MACE potential, ML and CALPHAD screening, alloy making, validation, feedback loop"/>
 </p>
 
 ### Toolbox
