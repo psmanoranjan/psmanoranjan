@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="P. S. Manoranjan Jena - AI/ML-driven alloy design">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#070b1a"/><stop offset=".55" stop-color="#0d1838"/><stop offset="1" stop-color="#0a2a44"/></linearGradient><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#818cf8"/><stop offset="1" stop-color="#f472b6"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#22d3ee" stop-opacity=".35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient></defs>
+<style>.f{font-family:"Segoe UI",Helvetica,Arial,sans-serif}.b{stroke-width:1;stroke-opacity:.13}.fl{stroke-width:1.4;stroke-opacity:.55;stroke-dasharray:4 10;animation:dash 1.8s linear infinite}@keyframes dash{to{stroke-dashoffset:-28}}.c1{stroke:#38bdf8}.c2{stroke:#818cf8}.c3{stroke:#f472b6}.c0{stroke:#22d3ee}.d1{animation-delay:-.3s}.d2{animation-delay:-.6s}.d3{animation-delay:-.9s}.d4{animation-delay:-1.2s}.d5{animation-delay:-1.5s}.p{transform-box:fill-box;transform-origin:center;animation:pulse 2.6s ease-in-out infinite}@keyframes pulse{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.3)}}.tw{fill:#93c5fd;animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.15}50%{opacity:.7}}.scan{animation:scan 6s linear infinite}@keyframes scan{to{transform:translateX(560px)}}.fade{animation:fade 1.2s ease-out both}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.n{fill:#0b1224;stroke-width:2.5}.lb{fill:#64748b;font-size:13px;text-anchor:middle}</style>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<circle class="tw" cx="392" cy="55" r="1" style="animation-delay:2.0s"/>
+<circle class="tw" cx="522" cy="31" r="1" style="animation-delay:0.3s"/>
+<circle class="tw" cx="691" cy="129" r="1" style="animation-delay:2.9s"/>
+<circle class="tw" cx="180" cy="45" r="1" style="animation-delay:0.9s"/>
+<circle class="tw" cx="973" cy="64" r="1" style="animation-delay:1.7s"/>
+<circle class="tw" cx="764" cy="122" r="1" style="animation-delay:1.6s"/>
+<circle class="tw" cx="84" cy="28" r="1" style="animation-delay:0.6s"/>
+<circle class="tw" cx="813" cy="138" r="1" style="animation-delay:0.9s"/>
+<circle class="tw" cx="701" cy="146" r="1" style="animation-delay:0.9s"/>
+<circle class="tw" cx="947" cy="220" r="1" style="animation-delay:0.7s"/>
+<circle class="tw" cx="688" cy="168" r="1" style="animation-delay:2.6s"/>
+<circle class="tw" cx="871" cy="96" r="1" style="animation-delay:2.9s"/>
+<circle class="tw" cx="798" cy="239" r="1" style="animation-delay:1.7s"/>
+<circle class="tw" cx="1043" cy="104" r="1" style="animation-delay:2.1s"/>
+<circle class="tw" cx="711" cy="184" r="1" style="animation-delay:1.4s"/>
+<circle class="tw" cx="1001" cy="293" r="1" style="animation-delay:1.4s"/>
+<circle class="tw" cx="794" cy="28" r="1" style="animation-delay:2.1s"/>
+<circle class="tw" cx="774" cy="308" r="1" style="animation-delay:2.5s"/>
+<circle class="tw" cx="148" cy="28" r="1" style="animation-delay:2.3s"/>
+<circle class="tw" cx="1038" cy="34" r="1" style="animation-delay:1.3s"/>
+<circle class="tw" cx="658" cy="275" r="1" style="animation-delay:2.5s"/>
+<circle class="tw" cx="1030" cy="94" r="1" style="animation-delay:1.2s"/>
+<circle class="tw" cx="320" cy="11" r="1" style="animation-delay:1.3s"/>
+<circle class="tw" cx="825" cy="165" r="1" style="animation-delay:1.9s"/>
+<circle class="tw" cx="808" cy="26" r="1" style="animation-delay:2.7s"/>
+<circle class="tw" cx="930" cy="272" r="1" style="animation-delay:2.4s"/>
+<circle class="tw" cx="758" cy="29" r="1" style="animation-delay:0.2s"/>
+<circle class="tw" cx="256" cy="59" r="1" style="animation-delay:1.0s"/>
+<circle class="tw" cx="72" cy="10" r="1" style="animation-delay:0.5s"/>
+<circle class="tw" cx="1042" cy="194" r="1" style="animation-delay:0.4s"/>
+<circle class="tw" cx="988" cy="58" r="1" style="animation-delay:0.1s"/>
+<circle class="tw" cx="1132" cy="168" r="1" style="animation-delay:0.4s"/>
+<circle class="tw" cx="651" cy="18" r="1" style="animation-delay:1.6s"/>
+<circle class="tw" cx="1165" cy="269" r="1" style="animation-delay:2.1s"/>
+<circle class="tw" cx="921" cy="170" r="1" style="animation-delay:2.3s"/>
+<circle class="tw" cx="1172" cy="266" r="1" style="animation-delay:2.4s"/>
+<circle class="tw" cx="976" cy="232" r="1" style="animation-delay:0.7s"/>
+<circle class="tw" cx="621" cy="117" r="1" style="animation-delay:0.1s"/>
+<circle class="tw" cx="827" cy="297" r="1" style="animation-delay:1.3s"/>
+<circle class="tw" cx="1116" cy="306" r="1" style="animation-delay:2.9s"/>
+<circle class="tw" cx="1072" cy="262" r="1" style="animation-delay:1.4s"/>
+<circle class="tw" cx="781" cy="250" r="1" style="animation-delay:0.3s"/>
+<circle class="tw" cx="789" cy="283" r="1" style="animation-delay:2.3s"/>
+<circle class="tw" cx="895" cy="153" r="1" style="animation-delay:0.5s"/>
+<circle class="tw" cx="941" cy="110" r="1" style="animation-delay:2.4s"/>
+<circle cx="865" cy="160" r="200" fill="url(#glow)"/>
+<path d="M625 60L671 60M625 60L648 110M671 60L648 110M671 60L694 110M648 110L694 110M648 110L625 160M648 110L671 160M694 110L671 160M625 160L671 160M625 160L648 210M671 160L648 210M671 160L694 210M648 210L694 210M648 210L625 260M648 210L671 260M694 210L671 260M625 260L671 260" stroke="#334155" stroke-width="2"/>
+<path class="fl c0" fill="none" d="M625 60L755 70M625 60L755 115M671 60L755 70M671 60L755 115M648 110L755 115M648 110L755 160M694 110L755 115M694 110L755 160M625 160L755 160M625 160L755 205M671 160L755 160M671 160L755 205M648 210L755 205M648 210L755 250M694 210L755 205M694 210L755 250M625 260L755 250M625 260L755 70M671 260L755 250M671 260L755 70"/>
+<path class="b c1" fill="none" d="M755 70L875 45M755 70L875 91M755 70L875 137M755 70L875 183M755 70L875 229M755 70L875 275M755 115L875 45M755 115L875 91M755 115L875 137M755 115L875 183M755 115L875 229M755 115L875 275M755 160L875 45M755 160L875 91M755 160L875 137M755 160L875 183M755 160L875 229M755 160L875 275M755 205L875 45M755 205L875 91M755 205L875 137M755 205L875 183M755 205L875 229M755 205L875 275M755 250L875 45M755 250L875 91M755 250L875 137M755 250L875 183M755 250L875 229M755 250L875 275"/>
+<path class="fl c1" fill="none" d="M755 70L875 45M755 70L875 137M755 70L875 229M755 115L875 45M755 115L875 137M755 115L875 229M755 160L875 45M755 160L875 137M755 160L875 229M755 205L875 45M755 205L875 137M755 205L875 229M755 250L875 45M755 250L875 137M755 250L875 229"/>
+<path class="fl c1 d3" fill="none" d="M755 70L875 91M755 70L875 183M755 70L875 275M755 115L875 91M755 115L875 183M755 115L875 275M755 160L875 91M755 160L875 183M755 160L875 275M755 205L875 91M755 205L875 183M755 205L875 275M755 250L875 91M755 250L875 183M755 250L875 275"/>
+<path class="b c2" fill="none" d="M875 45L985 70M875 45L985 115M875 45L985 160M875 45L985 205M875 45L985 250M875 91L985 70M875 91L985 115M875 91L985 160M875 91L985 205M875 91L985 250M875 137L985 70M875 137L985 115M875 137L985 160M875 137L985 205M875 137L985 250M875 183L985 70M875 183L985 115M875 183L985 160M875 183L985 205M875 183L985 250M875 229L985 70M875 229L985 115M875 229L985 160M875 229L985 205M875 229L985 250M875 275L985 70M875 275L985 115M875 275L985 160M875 275L985 205M875 275L985 250"/>
+<path class="fl c2" fill="none" d="M875 45L985 70M875 45L985 160M875 45L985 250M875 91L985 115M875 91L985 205M875 137L985 70M875 137L985 160M875 137L985 250M875 183L985 115M875 183L985 205M875 229L985 70M875 229L985 160M875 229L985 250M875 275L985 115M875 275L985 205"/>
+<path class="fl c2 d3" fill="none" d="M875 45L985 115M875 45L985 205M875 91L985 70M875 91L985 160M875 91L985 250M875 137L985 115M875 137L985 205M875 183L985 70M875 183L985 160M875 183L985 250M875 229L985 115M875 229L985 205M875 275L985 70M875 275L985 160M875 275L985 250"/>
+<path class="b c3" fill="none" d="M985 70L1095 105M985 70L1095 160M985 70L1095 215M985 115L1095 105M985 115L1095 160M985 115L1095 215M985 160L1095 105M985 160L1095 160M985 160L1095 215M985 205L1095 105M985 205L1095 160M985 205L1095 215M985 250L1095 105M985 250L1095 160M985 250L1095 215"/>
+<path class="fl c3" fill="none" d="M985 70L1095 105M985 70L1095 215M985 115L1095 160M985 160L1095 105M985 160L1095 215M985 205L1095 160M985 250L1095 105M985 250L1095 215"/>
+<path class="fl c3 d3" fill="none" d="M985 70L1095 160M985 115L1095 105M985 115L1095 215M985 160L1095 160M985 205L1095 105M985 205L1095 215M985 250L1095 160"/>
+<circle class="p" cx="625" cy="60" r="11" fill="#f59e0b" style="animation-delay:0.00s"/>
+<circle class="p" cx="671" cy="60" r="11" fill="#22d3ee" style="animation-delay:0.25s"/>
+<circle class="p" cx="648" cy="110" r="11" fill="#a78bfa" style="animation-delay:0.50s"/>
+<circle class="p" cx="694" cy="110" r="11" fill="#34d399" style="animation-delay:0.75s"/>
+<circle class="p" cx="625" cy="160" r="11" fill="#f472b6" style="animation-delay:1.00s"/>
+<circle class="p" cx="671" cy="160" r="11" fill="#f59e0b" style="animation-delay:1.25s"/>
+<circle class="p" cx="648" cy="210" r="11" fill="#22d3ee" style="animation-delay:1.50s"/>
+<circle class="p" cx="694" cy="210" r="11" fill="#a78bfa" style="animation-delay:1.75s"/>
+<circle class="p" cx="625" cy="260" r="11" fill="#34d399" style="animation-delay:2.00s"/>
+<circle class="p" cx="671" cy="260" r="11" fill="#f472b6" style="animation-delay:2.25s"/>
+<circle class="n" cx="755" cy="70" r="9" stroke="#38bdf8"/><circle class="p" cx="755" cy="70" r="4" fill="#38bdf8" style="animation-delay:0.0s"/>
+<circle class="n" cx="755" cy="115" r="9" stroke="#38bdf8"/><circle class="p" cx="755" cy="115" r="4" fill="#38bdf8" style="animation-delay:0.3s"/>
+<circle class="n" cx="755" cy="160" r="9" stroke="#38bdf8"/><circle class="p" cx="755" cy="160" r="4" fill="#38bdf8" style="animation-delay:0.6s"/>
+<circle class="n" cx="755" cy="205" r="9" stroke="#38bdf8"/><circle class="p" cx="755" cy="205" r="4" fill="#38bdf8" style="animation-delay:0.9s"/>
+<circle class="n" cx="755" cy="250" r="9" stroke="#38bdf8"/><circle class="p" cx="755" cy="250" r="4" fill="#38bdf8" style="animation-delay:1.2s"/>
+<circle class="n" cx="875" cy="45" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="45" r="4" fill="#818cf8" style="animation-delay:0.0s"/>
+<circle class="n" cx="875" cy="91" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="91" r="4" fill="#818cf8" style="animation-delay:0.3s"/>
+<circle class="n" cx="875" cy="137" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="137" r="4" fill="#818cf8" style="animation-delay:0.6s"/>
+<circle class="n" cx="875" cy="183" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="183" r="4" fill="#818cf8" style="animation-delay:0.9s"/>
+<circle class="n" cx="875" cy="229" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="229" r="4" fill="#818cf8" style="animation-delay:1.2s"/>
+<circle class="n" cx="875" cy="275" r="9" stroke="#818cf8"/><circle class="p" cx="875" cy="275" r="4" fill="#818cf8" style="animation-delay:1.5s"/>
+<circle class="n" cx="985" cy="70" r="9" stroke="#a78bfa"/><circle class="p" cx="985" cy="70" r="4" fill="#a78bfa" style="animation-delay:0.0s"/>
+<circle class="n" cx="985" cy="115" r="9" stroke="#a78bfa"/><circle class="p" cx="985" cy="115" r="4" fill="#a78bfa" style="animation-delay:0.3s"/>
+<circle class="n" cx="985" cy="160" r="9" stroke="#a78bfa"/><circle class="p" cx="985" cy="160" r="4" fill="#a78bfa" style="animation-delay:0.6s"/>
+<circle class="n" cx="985" cy="205" r="9" stroke="#a78bfa"/><circle class="p" cx="985" cy="205" r="4" fill="#a78bfa" style="animation-delay:0.9s"/>
+<circle class="n" cx="985" cy="250" r="9" stroke="#a78bfa"/><circle class="p" cx="985" cy="250" r="4" fill="#a78bfa" style="animation-delay:1.2s"/>
+<circle class="n" cx="1095" cy="105" r="9" stroke="#f472b6"/><circle class="p" cx="1095" cy="105" r="4" fill="#f472b6" style="animation-delay:0.0s"/>
+<circle class="n" cx="1095" cy="160" r="9" stroke="#f472b6"/><circle class="p" cx="1095" cy="160" r="4" fill="#f472b6" style="animation-delay:0.3s"/>
+<circle class="n" cx="1095" cy="215" r="9" stroke="#f472b6"/><circle class="p" cx="1095" cy="215" r="4" fill="#f472b6" style="animation-delay:0.6s"/>
+<text class="f" x="1113" y="110" fill="#e2e8f0" font-size="15" font-style="italic">E<tspan font-size="11" dy="4">f</tspan></text>
+<text class="f" x="1113" y="165" fill="#e2e8f0" font-size="15" font-style="italic">σ<tspan font-size="11" dy="4">y</tspan></text>
+<text class="f" x="1113" y="220" fill="#e2e8f0" font-size="15" font-style="italic">phase</text>
+<text class="f lb" x="647" y="305">atoms</text><text class="f lb" x="930" y="305">machine-learned model</text><text class="f lb" x="1120" y="305">properties</text>
+<g class="scan"><rect x="585" y="30" width="2" height="250" fill="url(#acc)" opacity=".35"/></g>
+<g class="fade"><text class="f" x="56" y="112" fill="#f8fafc" font-size="44" font-weight="700">P. S. Manoranjan Jena</text><rect x="58" y="130" width="300" height="4" rx="2" fill="url(#acc)"/><text class="f" x="56" y="172" fill="url(#acc)" font-size="22" font-weight="600">AI/ML-driven alloy design</text><text class="f" x="56" y="204" fill="#cbd5e1" font-size="17">DFT · machine-learned interatomic potentials · CALPHAD</text><text class="f" x="56" y="230" fill="#cbd5e1" font-size="17">atomic-resolution microscopy · high-temperature alloys</text><text class="f" x="56" y="272" fill="#94a3b8" font-size="15">ANRF National Postdoctoral Fellow · Indian Institute of Science, Bengaluru</text></g></svg>

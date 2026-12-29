@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-label="Training MACE potentials on DFT data | ML screening of refractory alloys | From electrons to macroscopic strength | Atomic-resolution data meets machine learning"><style>
+.t{font-family:Consolas,"Courier New",monospace;font-size:22px;fill:#22d3ee}.m{transform-box:fill-box;transform-origin:left}.k{fill:#f472b6;animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.g0{opacity:0;animation:o0 18.0s infinite}@keyframes o0{0%{opacity:0}0.01%,23.33%{opacity:1}23.34%,100%{opacity:0}}
+.m0{transform:scaleX(0);animation:m0 18.0s infinite}@keyframes m0{0%{transform:scaleX(0);animation-timing-function:steps(36,end)}11.11%,20.00%{transform:scaleX(1);animation-timing-function:steps(8,end)}23.33%,100%{transform:scaleX(0)}}
+.c0{animation:c0 18.0s infinite}@keyframes c0{0%{transform:translateX(0);animation-timing-function:steps(36,end)}11.11%,20.00%{transform:translateX(475px);animation-timing-function:steps(8,end)}23.33%,100%{transform:translateX(0)}}
+.g1{opacity:0;animation:o1 18.0s infinite}@keyframes o1{0%,25.00%{opacity:0}25.01%,48.33%{opacity:1}48.34%,100%{opacity:0}}
+.m1{transform:scaleX(0);animation:m1 18.0s infinite}@keyframes m1{0%,25.00%{transform:scaleX(0);animation-timing-function:steps(33,end)}36.11%,45.00%{transform:scaleX(1);animation-timing-function:steps(8,end)}48.33%,100%{transform:scaleX(0)}}
+.c1{animation:c1 18.0s infinite}@keyframes c1{0%,25.00%{transform:translateX(0);animation-timing-function:steps(33,end)}36.11%,45.00%{transform:translateX(436px);animation-timing-function:steps(8,end)}48.33%,100%{transform:translateX(0)}}
+.g2{opacity:0;animation:o2 18.0s infinite}@keyframes o2{0%,50.00%{opacity:0}50.01%,73.33%{opacity:1}73.34%,100%{opacity:0}}
+.m2{transform:scaleX(0);animation:m2 18.0s infinite}@keyframes m2{0%,50.00%{transform:scaleX(0);animation-timing-function:steps(38,end)}61.11%,70.00%{transform:scaleX(1);animation-timing-function:steps(8,end)}73.33%,100%{transform:scaleX(0)}}
+.c2{animation:c2 18.0s infinite}@keyframes c2{0%,50.00%{transform:translateX(0);animation-timing-function:steps(38,end)}61.11%,70.00%{transform:translateX(502px);animation-timing-function:steps(8,end)}73.33%,100%{transform:translateX(0)}}
+.g3{opacity:0;animation:o3 18.0s infinite}@keyframes o3{0%,75.00%{opacity:0}75.01%,98.33%{opacity:1}98.34%,100%{opacity:0}}
+.m3{transform:scaleX(0);animation:m3 18.0s infinite}@keyframes m3{0%,75.00%{transform:scaleX(0);animation-timing-function:steps(45,end)}86.11%,95.00%{transform:scaleX(1);animation-timing-function:steps(8,end)}98.33%,100%{transform:scaleX(0)}}
+.c3{animation:c3 18.0s infinite}@keyframes c3{0%,75.00%{transform:translateX(0);animation-timing-function:steps(45,end)}86.11%,95.00%{transform:translateX(594px);animation-timing-function:steps(8,end)}98.33%,100%{transform:translateX(0)}}
+</style><defs>
+<clipPath id="k0"><rect class="m m0" x="212.4" y="0" width="475.2" height="56"/></clipPath>
+<clipPath id="k1"><rect class="m m1" x="232.2" y="0" width="435.6" height="56"/></clipPath>
+<clipPath id="k2"><rect class="m m2" x="199.2" y="0" width="501.6" height="56"/></clipPath>
+<clipPath id="k3"><rect class="m m3" x="153.0" y="0" width="594.0" height="56"/></clipPath>
+</defs>
+<g class="g0"><text class="t" x="212.4" y="36" textLength="475.2" lengthAdjust="spacingAndGlyphs" clip-path="url(#k0)">Training MACE potentials on DFT data</text><g class="c0"><rect class="k" x="214.4" y="16" width="3" height="26"/></g></g>
+<g class="g1"><text class="t" x="232.2" y="36" textLength="435.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#k1)">ML screening of refractory alloys</text><g class="c1"><rect class="k" x="234.2" y="16" width="3" height="26"/></g></g>
+<g class="g2"><text class="t" x="199.2" y="36" textLength="501.6" lengthAdjust="spacingAndGlyphs" clip-path="url(#k2)">From electrons to macroscopic strength</text><g class="c2"><rect class="k" x="201.2" y="16" width="3" height="26"/></g></g>
+<g class="g3"><text class="t" x="153.0" y="36" textLength="594.0" lengthAdjust="spacingAndGlyphs" clip-path="url(#k3)">Atomic-resolution data meets machine learning</text><g class="c3"><rect class="k" x="155.0" y="16" width="3" height="26"/></g></g>
+</svg>
